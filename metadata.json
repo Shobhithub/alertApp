@@ -1,0 +1,8 @@
+{
+  "name": "Guardian Alert",
+  "description": "A high-stakes emergency alert application that sends location updates to family members via manual trigger or voice-activated distress detection.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
